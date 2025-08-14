@@ -1,0 +1,37 @@
+
+.tile {
+  width: 120px;
+  height: 120px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 26px;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.04) inset;
+}
+
+
+.tile--empty {
+  background: #000;
+  color: transparent;
+}
+
+
+.kbd-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 38px);
+  grid-auto-rows: 32px;
+  gap: 6px;
+}
+
+.kbd {
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 14px;
+  display: grid;
+  place-items: center;
+}
+
+
