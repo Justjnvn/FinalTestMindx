@@ -1,6 +1,6 @@
-// ----- Cấu hình -----
+
 const COLS = 4;
-const ROWS = 3; // 12 ô (1..11 + ô đen)
+const ROWS = 3; 
 const COLORS = [
   ['bg-green-100','text-green-500'],
   ['bg-red-100','text-red-500'],
@@ -15,7 +15,7 @@ const COLORS = [
   ['bg-lime-100','text-lime-500']
 ];
 
-let board = [];          // 12 phần tử: 1..11 và 0 (0 là ô đen)
+let board = [];         
 let playing = false;
 let timerId = null;
 let sec = 0;
@@ -35,7 +35,7 @@ const btnCloseWin = $('#btnCloseWin');
 
 function resetBoard() {
   board = Array.from({ length: ROWS * COLS }, (_, i) =>
-    (i < ROWS * COLS - 1 ? i + 1 : 0) // cuối là ô đen (0)
+    (i < ROWS * COLS - 1 ? i + 1 : 0) 
   );
 }
 
